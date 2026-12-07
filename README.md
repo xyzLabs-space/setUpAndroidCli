@@ -69,3 +69,8 @@ Once `BUILD SUCCESSFUL` appears, clean up the temporary test folder before commi
 ```bash
 cd .. && rm -rf TestComposeApp
 ```
+
+
+
+
+**migrated**
